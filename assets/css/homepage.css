@@ -1,0 +1,40 @@
+.internship-banner {
+  box-sizing: border-box;
+  max-width: 960px;
+  margin: 0 auto 32px;
+  padding: 28px 32px;
+  border-radius: 12px;
+  background: #043361;
+  color: #fff;
+  text-align: center;
+}
+
+.internship-banner h2 {
+  margin: 0 0 14px;
+  color: #fff;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.internship-banner p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.internship-banner a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.internship-banner a:hover,
+.internship-banner a:focus-visible {
+  color: #c5eaff;
+}
+
+@media screen and (max-width: 480px) {
+  .internship-banner {
+    padding: 24px 18px;
+  }
+}

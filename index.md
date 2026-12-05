@@ -3,7 +3,13 @@ layout: homepage
 ---
 
 ## About
-I’m a Ph.D student in Artificial Intelligence. My research focuses on making deep learning models more trustworthy and reliable. I want to ensure that the models I train solve the actual problem, not just find shortcuts in the data. To achieve this, I explore different approaches, such as designing neural networks that are easier to interpret, measuring how certain models are in their predictions, and using special layers to guide the model's output.
+I'm a PhD student in Artificial Intelligence. My research focuses on making deep learning models more trustworthy and reliable. I approach this from various angles, ranging from quantifying uncertainty in model predictions to continuously monitoring machine learning models with statistical guarantees. My previous work also included easier-to-interpret neural networks and representation learning.
+
+**Current research interests:**
+
+- Uncertainty quantification in deep learning
+- Bayesian deep learning
+- Sequential testing in machine learning, with applications to performance monitoring, distribution shift detection, and adaptive inference in deep learning.
 
 ## Education
 - Ph.D., Artificial Intelligence *(Ongoing)* |
