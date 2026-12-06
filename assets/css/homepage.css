@@ -33,6 +33,30 @@
   color: #c5eaff;
 }
 
+@media screen and (min-width: 961px) {
+  .wrapper {
+    display: grid;
+    grid-template-columns: 232px minmax(0, 650px);
+    column-gap: 78px;
+    align-items: start;
+    max-width: 100%;
+  }
+
+  .wrapper > header {
+    position: sticky;
+    top: 24px;
+    float: none;
+    width: auto;
+    margin-top: 4em;
+    padding-top: 0;
+  }
+
+  .wrapper > section {
+    float: none;
+    width: auto;
+  }
+}
+
 @media screen and (max-width: 480px) {
   .internship-banner {
     padding: 24px 18px;
